@@ -1,0 +1,470 @@
+[
+  {
+    "url": "http://bigbusinessjournal.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com/search.htm",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/w/index.php?title=Special:UsabilityInitiativeOptIn&from=Lorenzo_von_Matterhorn",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Lorenzo_von_Matterhorn",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/w/index.php?title=The_Playbook_(How_I_Met_Your_Mother)&action=edit",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Beatles",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Cloud-seeding",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Cocker_Spaniel",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Fashion",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Gerbil",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Lorenzo_von_Matterhorn",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Milanese",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Puppies",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/River_Po",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Short-term_memory_loss",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/The_Playbook_(How_I_Met_Your_Mother)",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://lorenzovonmatterhorn.com:80/images/lvm_2.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://lorenzovonmatterhorn.com:80/images/transparent.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://lorenzovonmatterhorn.com:80/images/wiki_logo.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://outlook.office.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com/interview.htm",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com/penissize.htm",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cindy.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.extremitiesquarterly.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.lorenzovonmatterhorn.com:80/images/lvm_2.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.lorenzovonmatterhorn.com:80/index.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.lorenzovonmatterhorn.com:80/images/transparent.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.lorenzovonmatterhorn.com:80/index.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.lorenzovonmatterhorn.com:80/images/wiki_logo.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.lorenzovonmatterhorn.com:80/index.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.myspace.com/lorenzovonmatterhorn",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.wikipedia.org/search-redirect.php",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://lorenzovonmatterhorn.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "https://charles.studio.disney.com/aspera/faspex",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://fox.okta.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/gateworks.html",
+    "depth": 1
+  },
+  {
+    "url": "https://myapplications.microsoft.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://passwordreset.microsoftonline.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://player.vimeo.com/video/{id}",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/javascript/semantic.min.js",
+    "depth": 1
+  },
+  {
+    "url": "https://support.tvbyfox.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://tcft.foxinc.com:11800/f?p=103",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://tv.foxinc.com:8080/television-production-mobile-web/index.jsf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://tv.foxinc.com:8080/television-production-web/index.jsf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://tvbyfox.box.com/s/8x63kvnqcyqrvjrl8h13v5zv36grwnb7",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/menus.html",
+    "depth": 1
+  },
+  {
+    "url": "https://tvbyfox.box.com/s/v8bizjhqic24kq7yombf185a8d7u5y2a",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/menus.html",
+    "depth": 1
+  },
+  {
+    "url": "https://tvbyfox.okta.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://tvbyfox.okta.com/app/tvbyfox_informationportal_1/exkcax0hxgGQF8bop0x7/sso/saml",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://twdc.insidedisney.com/commissary-menus/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/menus.html",
+    "depth": 1
+  },
+  {
+    "url": "https://wayfinder.fox",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://wdtvs.app.box.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/brand-icons.eot",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/brand-icons.eot?",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/brand-icons.svg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/brand-icons.ttf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/brand-icons.woff",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/brand-icons.woff2",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/icons.eot",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/icons.eot?",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/icons.svg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/icons.ttf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/icons.woff",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/outline-icons.eot",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/outline-icons.eot?",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/outline-icons.svg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/outline-icons.ttf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/outline-icons.woff",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/fonts/outline-icons.woff2",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/css/themes/default/assets/images/flags.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/font/OpenSans.eot",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/font/OpenSans.eot?",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/font/OpenSans.svg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/font/OpenSans.ttf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/font/OpenSans.woff",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/semantic.min.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/images/blue-titlebar.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/css/custom.css?version=4.0",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/index.html",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/gateworks.html",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/static/guides/WDTVS and 20tva User Accounts - App-Specific Instructions.pdf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/news.html",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/static/guides/WDTVS and 20tva User Accounts - First Time Login.pdf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/news.html",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/static/guides/WDTVS and 20tva User Accounts - How to Access Email.pdf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/news.html",
+    "depth": 1
+  },
+  {
+    "url": "https://www.lorenzovonmatterhorn.com/static/guides/WDTVS and 20tva User Accounts - Outlook Setup for Windows.pdf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/news.html",
+    "depth": 1
+  },
+  {
+    "url": "https://www.youtube.com/embed/{id}",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/javascript/semantic.min.js",
+    "depth": 1
+  },
+  {
+    "url": "https://xt-gateworks.ent.apps.fox/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.lorenzovonmatterhorn.com/gateworks.html",
+    "depth": 1
+  }
+]

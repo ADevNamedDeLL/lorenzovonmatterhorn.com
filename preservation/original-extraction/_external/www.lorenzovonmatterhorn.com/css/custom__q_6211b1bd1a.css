@@ -1,0 +1,167 @@
+/* =Custom CSS
+-------------------------------------------------------------- */
+
+body {
+	background-color: #eee;
+	font-size: 16px;
+}
+
+#site-container {
+	max-width: 1024px;
+	margin: auto;
+}
+
+#header {
+	background-color: #434343;
+	color: white;
+	border: 1px solid black;
+}
+
+#header h1 {
+	font-size: 4em;
+	padding: 0;
+	margin: 0;
+	font-weight: 400;
+}
+
+#header img {
+	padding: 0;
+}
+
+
+h3 {
+	margin-top: 0;
+	margin-bottom: .5em;
+	padding: 0;
+}
+
+h4.label {
+	text-align: center;
+	white-space: nowrap;
+	margin-bottom: 0;
+}
+
+#header a {
+	color: white;
+}
+
+.ui.small.image {
+	width: 200px;
+}
+
+#site-content {
+	border-left: 1px solid black;
+	border-right: 1px solid black;
+	background-color: white;
+}
+
+a {
+	text-decoration: none;
+	color: #A91C15;
+}
+
+a:hover { color: #EB5B53; }
+
+.small {
+	font-size: .9em;
+	color: gray;
+}
+
+.center {
+	text-align: center;
+}
+
+#icons {
+	margin: 1em 0;
+	padding: 0;
+}
+
+.app { margin-bottom: 2em; }
+
+.app a img:hover {
+    opacity: 0.7;
+    filter: alpha(opacity=70); /* For IE8 and earlier */
+}
+
+#contact
+{
+	background-color: #434343;
+	border: 1px solid black;
+	color: white;
+	padding: 4px 0;
+	font-size: 16px;
+/* 
+	background-image: url(../images/blue-titlebar.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+ */
+}
+
+#contact a {
+	color: white;
+	text-decoration: underline;
+}
+
+#contact a:hover {
+	color: #cfcfcf;
+}
+
+span.avoidwrap {
+	display:inline-block; 
+	margin-left: .5em; 
+}
+
+.ui.tabular.menu .item {
+	border-bottom: 1px;
+}
+
+.menutext {
+	white-space: pre-line;
+}
+
+.menutext, .menuheader {
+	text-align: center;
+}
+
+.menuheader {
+	color: #06a5cc;
+}
+
+.menucafe {
+	font-size: 14px;
+	padding: 1em;
+	border: 1px solid black;
+	background-color: #ffe;
+	white-space: pre-line;
+}
+
+.resp-container {
+    position: relative;
+    overflow: hidden;
+    padding-top: 56.25%;
+    height: 400px;
+    margin-top: 1em;
+}
+
+.resp-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+@media screen and (max-width: 768px){
+	#header-image {
+		padding: 0 1rem !important;
+	}
+}
+
+@media handheld, only screen and (max-width: 414px) and (orientation:portrait){
+	h4.label{ white-space: normal; }
+}
+
+@media handheld, only screen and (max-width: 320px) and (orientation:portrait){
+	h4.label{ font-size: 90%; }
+}

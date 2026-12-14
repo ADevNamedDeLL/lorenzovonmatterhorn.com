@@ -1,0 +1,35 @@
+{
+  "expected": 47,
+  "downloaded": 46,
+  "failed": 1,
+  "digest_verified": 46,
+  "digest_unavailable": 1,
+  "digest_failed": 0,
+  "external_captures": 0,
+  "missing_for_snapshot_strategy": [],
+  "missing_resources": 78,
+  "warc_records": 0,
+  "failures": [
+    {
+      "capture": {
+        "urlkey": "com,lorenzovonmatterhorn)/images/protect-your-inbox.png",
+        "timestamp": "20210511231501",
+        "original": "https://www.lorenzovonmatterhorn.com/images/protect-your-inbox.png",
+        "mimetype": "image/png",
+        "statuscode": "200",
+        "digest": "ER5ZBFSSO43MKIHKI6L22BW2ACKIGQCV",
+        "length": "240920",
+        "source": "scope",
+        "depth": 0
+      },
+      "cache_path": "1240d5bbbcd67f93186a9751cd343fd7fe8025ef6efd2c74d64839bfc2fd3995.body",
+      "response_headers": {},
+      "response_status": 0,
+      "raw_size": 0,
+      "decoded_size": 0,
+      "digest_verified": null,
+      "error": "[WinError 5] Access is denied: 'Z:\\\\Work Z\\\\HIMYM SITES PRESERVED\\\\Extractor\\\\lorenzovonmatterhorn_2020\\\\.wayback-state.json.tmp' -> 'Z:\\\\Work Z\\\\HIMYM SITES PRESERVED\\\\Extractor\\\\lorenzovonmatterhorn_2020\\\\.wayback-state.json'"
+    }
+  ],
+  "integrity_failures": []
+}
