@@ -18,7 +18,7 @@ The aim is to retain the original presentation, content, imagery, navigation, an
 
 The original page content, markup, and visual styling have been retained. A small CSS override centers the fixed-width 900px page horizontally in the browser instead of leaving it aligned to the left edge. No new page content or replacement assets were added.
 
-## Run locally
+## Or Run locally
 
 Open `index.html` in a browser, or run a local server from this directory:
 
